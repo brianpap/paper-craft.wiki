@@ -1,0 +1,2 @@
+Harvest is the amount of wood you get per second 
+the anvil adds 10 L.V.
